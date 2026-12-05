@@ -1,0 +1,72 @@
+# 🚀 GOFUNDI: DEVELOPER HANDOVER & NEXT STEPS
+
+## 📩 The Developer Handover Message (Send this to your developer)
+
+**Subject: GoFundi MVP Development - 3-Week Sprint Handover**
+
+Hi [Developer's Name],
+
+We are ready to begin the 3-week sprint to build the GoFundi MVP. Please review the following materials carefully before we start. The project is structured, documented, and ready for execution.
+
+**1. The Master Blueprint (Your Bible)**
+Everything you need to know about the business logic, database schema, backend code, and frontend screens is located here:
+👉 [Insert your GitHub Repository URL here]
+*Action:* Please clone the repo, read the README.md file completely, and run `docker-compose up` to ensure the database and backend boot up on your local machine.
+
+**2. The Scope of Work (What you are building)**
+We are building a "Concierge" MVP. We are NOT building the automated Enterprise version yet. 
+*   **Backend:** Node.js/TypeScript, PostgreSQL. Implement the provided `server.ts`, `admin.router.ts`, and `ussd.controller.ts`.
+*   **Frontend:** React Native (Expo). Build the two screens provided in the blueprint (Client Escrow Screen and Fundi Dashboard).
+*   **Payment:** Use the `ManualMpesaAdapter.ts`. Do NOT integrate a real automated M-Pesa API yet. The backend will simply return Paybill instructions to the app.
+*   **Admin:** The EJS dashboard must be functional so I can manually verify Fundis and release payouts.
+
+**3. Project Milestones (3 Weeks)**
+*   **Week 1 (Backend & DB):** Setup the VPS, run the Docker containers, implement the USSD controller, and ensure the Admin Dashboard is accessible and secure. 
+*   **Week 2 (Frontend):** Build the Client App (React Native) and the Fundi App. Connect them to the local backend.
+*   **Week 3 (Integration & Deploy):** Deploy the backend to the VPS, build the APK for the apps, and hand over all credentials and documentation.
+
+**4. What I need from you (Next Steps)**
+*   Reply to confirm you have read the README.md and understand the **Adapter Pattern** (for payments) and the **Manual KYC** flow.
+*   Confirm you have Docker installed on your machine.
+*   Let's schedule a 15-minute call tomorrow to officially kick off the sprint.
+
+Welcome to the team. Let's build this.
+
+Best,
+Abdizzo-Tech
+Founder, GoFundi
+
+---
+
+## 🔑 Founder's Preparation Checklist (Before the Developer Starts)
+
+Before your developer writes a single line of code, you need to set up the accounts and hand them the keys. 
+
+1.  **GitHub:** Ensure you have invited them as a collaborator to your `gofundi` repository.
+2.  **VPS (DigitalOcean/Linode):** Buy a cheap server (KES 1,500/month). Give them the root password.
+3.  **Africa's Talking Account:** Go to `africastalking.com` and create a sandbox account. This is for the USSD codes. Give them the API Key.
+4.  **M-Pesa Paybill:** You need a Paybill number (even a temporary one). They will hardcode this into the `ManualMpesaAdapter`.
+5.  **Expo Account:** Have them create an Expo account so you can test the app on your Android phone via the Expo Go app.
+
+---
+
+## 🛑 The Rule of Scope (Protect your KES 100,000)
+
+Developers are notorious for "scope creep." They might say, *"Why don't we just add the automated M-Pesa integration? It will only take a few days."* 
+
+**Say NO.** 
+Remind them: *"The blueprint says we use the Manual Adapter. We will automate it in Phase 3 when we have funding."*
+
+---
+
+## 🎯 Immediate Next Steps for Abdizzo-Tech (This Week)
+
+1. **Buy the Domain:** Go to Truehost Kenya or Namecheap. Buy `gofundi.co.ke` (or `gofundi.app` if taken). Cost: ~KES 1,500.
+2. **Register the Company:** Open the eCitizen app. Go to Business Registration Service (BRS). Do a name search for "GoFundi Technologies Limited" (KES 150). Reserve it and complete the registration (approx. KES 10,000).
+3. **Register with ODPC:** Register as a Data Controller with the Office of the Data Protection Commissioner.
+4. **Print the Badges:** Go to a local printing shop. Print 50 physical ID badges that say "GoFundi Verified" with a lanyard.
+5. **Hit the Streets:** Go to Kilimani. Walk into hardware shops. Use the Fundi Pitch: *"You don't need a smartphone. Reply YES, do the work, and get paid directly to your M-Pesa."* Take their photos, get their IDs on WhatsApp, and manually add them to your database.
+
+---
+
+*End of Document. Maintained by Abdizzo-Tech.*
